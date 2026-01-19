@@ -1,0 +1,8 @@
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\bin\Debug\CircularQueue.exe.config
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\bin\Debug\CircularQueue.exe
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\bin\Debug\CircularQueue.pdb
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\obj\Debug\CircularQueue.csproj.AssemblyReference.cache
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\obj\Debug\CircularQueue.csproj.CoreCompileInputs.cache
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\obj\Debug\CircularQueue.exe
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\obj\Debug\CircularQueue.pdb
+C:\Users\aisha_ppxjc2l\source\repos\CircularQueue\obj\Debug\CircularQueue.exe.config
